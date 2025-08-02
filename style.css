@@ -6,61 +6,74 @@
 }
 .bdy{
     margin: 0%;
-    background-color: #f7d0eb;
+    background-image: linear-gradient(to top, #fbc2eb 0%, #a6c1ee 100%);
+    /* background-color:background-image: linear-gradient(to top, #fbc2eb 0%, #a6c1ee 100%); */
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    
+    flex-direction: column;
+   
+    height: 100vh;
+} 
+.cnc{
+   background-color: #EE82EE;
+    
     align-items: center;
     justify-content: center;
     display: flex;
     /* text-align: center; */
-    height: 100vh;
-} 
-.cn{
-    background-color: rgb(134, 183, 236);
-    max-width: 500px;
-    min-height: 500px;
-    width:100%;
-    display:grid;
-    place-items:center;
-    
-    
+    flex-direction: column;
     border-radius: 10px;
+    border: none;
+    box-shadow: 0px 5px 5px rgb(243, 168, 220);
+    height: 80vh;
 }
-button{
-    text-align: center;
-    border: 2px solid rgb(219, 219, 222);
-    border-radius: 10px;
-    padding: 20px;
-    margin: 10px;
-    width: 100px;
-    height: 50px;
-    cursor: pointer;
-    
+#cn{
+    color: rgb(238, 38, 161);
+    font-size: 40px;
 }
-
-#rock{
-    background-color: blue;
-    
-    
-}
-#paper{
-    background-color: red;
-    
-}
-#scissor{
-    background-color: aqua;
-    
-}
-.tt{
+.btn{
     margin: 30px;
-    /* padding-top: 50px; */
+    padding: 20px;
+    
+    
 }
-#rs,#score{
-    padding-top: 10px 0;
-}
-#uscore{
-    color: rgb(19, 246, 19);
+#start{
+         
+    background-color: rgb(96, 249, 96);
     font-size: 20px;
+    cursor: pointer;
+    color: black;
+    width: 80px;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0px 5px 5px rgb(168, 243, 168);
 }
-#cscore{
-    color: rgb(249, 69, 69);
+#stop{
+    background-color: red;
     font-size: 20px;
+    cursor: pointer;
+    color: black;
+    width: 80px;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0px 5px 5px rgb(250, 127, 127);
+    
+}
+#reset{
+    background-color: yellow;
+    font-size: 20px;
+    cursor: pointer;
+    color: black;
+    width: 80px;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0px 5px 5px rgb(243, 243, 168);
 }
